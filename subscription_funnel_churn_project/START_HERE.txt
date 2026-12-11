@@ -1,0 +1,8 @@
+DAY 1 QUICK START
+1. Open README.md.
+2. Open notebooks/analysis.py in VS Code OR notebooks/subscription_funnel_churn_analysis.ipynb in Jupyter.
+3. Install dependencies: pip install pandas numpy matplotlib
+4. Run the script: python notebooks/analysis.py
+5. Open the generated reports/*.csv and *.png files.
+6. Next: import CSVs into MySQL Workbench and run sql/analysis_queries.sql.
+7. Build Power BI using power_bi/dashboard_build_guide.md.
